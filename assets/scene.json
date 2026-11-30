@@ -1,8 +1,8 @@
 {
-  "season": "autumn",
-  "kind": "leaf",
+  "season": "winter",
+  "kind": "snow",
   "cond": "clear night",
-  "temp": 13,
+  "temp": 14,
   "is_day": false,
   "live": true
 }
