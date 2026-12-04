@@ -1,8 +1,8 @@
 {
   "season": "winter",
   "kind": "snow",
-  "cond": "season mode",
-  "temp": null,
-  "is_day": true,
-  "live": false
+  "cond": "cloudy",
+  "temp": 14,
+  "is_day": false,
+  "live": true
 }
