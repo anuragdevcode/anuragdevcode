@@ -1,8 +1,8 @@
 {
   "season": "winter",
   "kind": "snow",
-  "cond": "cloudy",
-  "temp": 12,
+  "cond": "clear night",
+  "temp": 11,
   "is_day": false,
   "live": true
 }
