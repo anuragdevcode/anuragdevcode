@@ -1,8 +1,8 @@
 {
   "season": "winter",
-  "kind": "fog",
-  "cond": "fog",
-  "temp": 6,
-  "is_day": false,
+  "kind": "snow",
+  "cond": "clear",
+  "temp": 10,
+  "is_day": true,
   "live": true
 }
